@@ -1,0 +1,5 @@
+species	gff	pep	cds
+A	A.gff3	A.pep.fa	A.cds.fa
+B	B.gff3	B.pep.fa	B.cds.fa
+C	C.gff3	C.pep.fa	C.cds.fa
+D	D.gff3	D.pep.fa	D.cds.fa

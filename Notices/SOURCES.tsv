@@ -1,0 +1,7 @@
+SHA256	File	URL
+44be9c9ecfe04129c4dea0a7e1b36ad476c9cc07c292016ac98e7b41514f2440	qtbase-everywhere-src-6.9.2.tar.xz	https://download.qt.io/archive/qt/6.9/6.9.2/submodules/qtbase-everywhere-src-6.9.2.tar.xz
+d984cab8f26334aa1c15e5b8f0cd9f1b7c0c1289fe0b68c1c84ab469b75605a5	qtsvg-everywhere-src-6.9.2.tar.xz	https://download.qt.io/archive/qt/6.9/6.9.2/submodules/qtsvg-everywhere-src-6.9.2.tar.xz
+8a023f7e2f57dedc02e2ab10c975f7cb3cccac9b8f0823c12fd6824834549139	qtimageformats-everywhere-src-6.9.2.tar.xz	https://download.qt.io/archive/qt/6.9/6.9.2/submodules/qtimageformats-everywhere-src-6.9.2.tar.xz
+c73bb6281ed365c0f954f4b1b6e1b13e1b3fefd94854f46fcd9a412f641f7ed6	qttranslations-everywhere-src-6.9.2.tar.xz	https://download.qt.io/archive/qt/6.9/6.9.2/submodules/qttranslations-everywhere-src-6.9.2.tar.xz
+9ec087465342bdc9dbe492a30e58fdbbc5448655deacf5982a0fe7123f59222d	pyside-setup-everywhere-src-6.9.2.tar.xz	https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.9.2-src/pyside-setup-everywhere-src-6.9.2.tar.xz
+9c7e71a096c2a722b2f5d8c0b17866568b58c672c702492b8e8dfbce57472d66	diamond-2.2.9.tar.gz	https://codeload.github.com/bbuchfink/diamond/tar.gz/refs/tags/v2.2.9
